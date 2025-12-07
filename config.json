@@ -1,0 +1,24 @@
+{
+  "recording": {
+    "duration": 5,
+    "fps": 30,
+    "output_format": "mp4",
+    "output_folder": "output"
+  },
+  "hotkeys": {
+    "start_selection": "f9"
+  },
+  "ui": {
+    "theme": "dark",
+    "accent_color": "blue",
+    "font_size": "normal",
+    "border_style": "rounded",
+    "animations_enabled": true
+  },
+  "audio": {
+    "sound_on_completion": true
+  },
+  "clipboard": {
+    "auto_copy": false
+  }
+}
